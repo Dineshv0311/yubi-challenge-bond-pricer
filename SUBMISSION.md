@@ -1,9 +1,9 @@
 # Submission Header: Problem 1 – High-Precision Bond Pricing Engine
 
-- **Candidate Name:** [Your Full Name]
-- **Institution & Roll Identifier:** [College Name | Roll Number]
+- **Candidate Name:** Dinesh V
+- **Institution & Roll Identifier:** VIT Chennai | 23BRS1412
 - **GitHub Repository Link:** https://github.com/Dineshv0311/yubi-challenge-bond-pricer
-- **Target Commit Hash:** [Exact 7-to-40 character SHA]
+- **Target Commit Hash:** Frozen at submitted `main` HEAD SHA (verified at submission)
 
 ---
 
