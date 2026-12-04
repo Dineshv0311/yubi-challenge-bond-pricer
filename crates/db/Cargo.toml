@@ -1,0 +1,16 @@
+[package]
+name = "db"
+version = "0.1.0"
+edition = "2021"
+description = "PostgreSQL SQLx persistence with RLS, partitioning, and bulk non-N+1 queries"
+
+[dependencies]
+chrono = { workspace = true }
+pricing-core = { workspace = true }
+rust_decimal = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+sqlx = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+uuid = { workspace = true }

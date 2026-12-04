@@ -1,0 +1,119 @@
+[
+  {
+    "id": "YUBI-NCD-2029",
+    "currency": "INR",
+    "face_value": "100000.00",
+    "issue_date": "2024-06-15",
+    "maturity_date": "2029-06-15",
+    "first_coupon_date": null,
+    "penultimate_coupon_date": null,
+    "frequency": "SemiAnnual",
+    "day_count": "Act365F",
+    "business_day": "ModifiedFollowing",
+    "coupon": { "type": "Fixed", "rate": "0.0850" },
+    "amortization": { "type": "Bullet" },
+    "embedded_options": [],
+    "market_clean_price": "102.35",
+    "quoted_yield": null,
+    "elasticity": {
+      "base_price": "102.35",
+      "base_demand": "50000000",
+      "price_elasticity": -2.8,
+      "order_quantity": "85000000",
+      "liquidity_impact_bps": 12.0
+    }
+  },
+  {
+    "id": "GSEC-2036-STD",
+    "currency": "INR",
+    "face_value": "100.00",
+    "issue_date": "2026-01-15",
+    "maturity_date": "2036-01-15",
+    "first_coupon_date": null,
+    "penultimate_coupon_date": null,
+    "frequency": "SemiAnnual",
+    "day_count": "Thirty360Us",
+    "business_day": "Following",
+    "coupon": { "type": "Fixed", "rate": "0.0732" },
+    "amortization": { "type": "Bullet" },
+    "embedded_options": [],
+    "market_clean_price": null,
+    "quoted_yield": "0.0732",
+    "elasticity": null
+  },
+  {
+    "id": "CORP-FRN-2028",
+    "currency": "INR",
+    "face_value": "1000.00",
+    "issue_date": "2025-03-01",
+    "maturity_date": "2028-09-01",
+    "first_coupon_date": null,
+    "penultimate_coupon_date": null,
+    "frequency": "Quarterly",
+    "day_count": "Act360",
+    "business_day": "ModifiedFollowing",
+    "coupon": {
+      "type": "Floating",
+      "spread": "0.0175",
+      "reference_rate": "0.0650",
+      "floor": "0.0700",
+      "cap": "0.0950"
+    },
+    "amortization": { "type": "Bullet" },
+    "embedded_options": [],
+    "market_clean_price": null,
+    "quoted_yield": null,
+    "elasticity": null
+  },
+  {
+    "id": "INFRA-AMORT-30",
+    "currency": "INR",
+    "face_value": "1000000.00",
+    "issue_date": "2025-07-01",
+    "maturity_date": "2030-07-01",
+    "first_coupon_date": "2025-10-01",
+    "penultimate_coupon_date": null,
+    "frequency": "Annual",
+    "day_count": "ActActIsda",
+    "business_day": "ModifiedFollowing",
+    "coupon": {
+      "type": "StepUp",
+      "steps": [
+        { "effective_date": "2025-07-01", "rate": "0.0800" },
+        { "effective_date": "2027-07-01", "rate": "0.0875" },
+        { "effective_date": "2029-07-01", "rate": "0.0925" }
+      ]
+    },
+    "amortization": { "type": "Linear", "installments": 3 },
+    "embedded_options": [
+      { "date": "2028-07-01", "price_pct": "101.00", "kind": "Call" }
+    ],
+    "market_clean_price": "101.20",
+    "quoted_yield": null,
+    "elasticity": {
+      "base_price": "101.20",
+      "base_demand": "100000000",
+      "price_elasticity": -1.9,
+      "order_quantity": "140000000",
+      "liquidity_impact_bps": 18.0
+    }
+  },
+  {
+    "id": "ZCB-NBFC-2028",
+    "currency": "INR",
+    "face_value": "1000.00",
+    "issue_date": "2025-06-15",
+    "maturity_date": "2028-06-15",
+    "first_coupon_date": null,
+    "penultimate_coupon_date": null,
+    "frequency": "Zero",
+    "day_count": "Act365F",
+    "business_day": "Following",
+    "coupon": { "type": "Zero" },
+    "amortization": { "type": "Bullet" },
+    "embedded_options": [],
+    "market_clean_price": null,
+    "quoted_yield": null,
+    "elasticity": null
+  }
+]

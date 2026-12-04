@@ -1,0 +1,15 @@
+[package]
+name = "cache"
+version = "0.1.0"
+edition = "2021"
+description = "Redis caching and Redis Streams async job queue"
+
+[dependencies]
+pricing-core = { workspace = true }
+redis = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+uuid = { workspace = true }

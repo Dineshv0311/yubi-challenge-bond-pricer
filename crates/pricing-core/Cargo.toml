@@ -1,0 +1,13 @@
+[package]
+name = "pricing-core"
+version = "0.1.0"
+edition = "2021"
+description = "Pure deterministic fixed-income bond pricing, schedule, curve, and elasticity math"
+
+[dependencies]
+chrono = { workspace = true }
+rayon = { workspace = true }
+rust_decimal = { workspace = true }
+rust_decimal_macros = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }

@@ -1,0 +1,17 @@
+[package]
+name = "market-feed"
+version = "0.1.0"
+edition = "2021"
+description = "Async tokio + reqwest live bond & yield-curve data feeds"
+
+[dependencies]
+chrono = { workspace = true }
+pricing-core = { workspace = true }
+reqwest = { workspace = true }
+rust_decimal = { workspace = true }
+rust_decimal_macros = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }

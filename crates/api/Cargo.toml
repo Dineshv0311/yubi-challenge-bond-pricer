@@ -1,0 +1,21 @@
+[package]
+name = "api"
+version = "0.1.0"
+edition = "2021"
+description = "Axum REST API and background queue worker"
+
+[dependencies]
+axum = { workspace = true }
+cache = { workspace = true }
+chrono = { workspace = true }
+db = { workspace = true }
+market-feed = { workspace = true }
+pricing-core = { workspace = true }
+rust_decimal = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tower-http = { workspace = true }
+tracing = { workspace = true }
+uuid = { workspace = true }
